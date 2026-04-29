@@ -1,0 +1,79 @@
+
+Gallagher & Associates — 3 keep / 0 drop / 0 no-decision  (raw 3)
+  KEEP  Exhibit Designer  [exhibit designer]  conf=0.95
+        Exhibit design is a core craft at exhibition firms; entry-level seniority at Gallagher & Associates (a leading exhibition design firm) is in scope.
+  KEEP  Senior Exhibit Designer  [senior exhibit designer]  conf=0.98
+        Senior exhibit designer is squarely in scope—exhibition design craft with clear seniority signal at a premier exhibition firm.
+  KEEP  Senior Graphic Designer  [senior graphic designer]  conf=0.85
+        Senior graphic designer at Gallagher & Associates (exhibition firm) is likely exhibition/environmental graphics rather than print-collateral work; seniority and firm context support relevance.
+
+Solid Light — 1 keep / 0 drop / 0 no-decision  (raw 1)
+  KEEP  Creative Director - Full Time  [creative director]  conf=0.90
+        Creative director is a design-leadership role; Solid Light is a creative-tech/experiential studio, making this relevant regardless of detailed scope.
+
+Gensler (Experience Design group) — 12 keep / 17 drop / 0 no-decision  (raw 29)
+  KEEP  Design Manager – Sports & Entertainment - Senior  [senior design manager]  conf=0.80
+        Design Manager at Gensler Experience Design group with Sports & Entertainment specialization suggests experiential/event design leadership, positioning it as design-leadership within the experiential craft.
+  KEEP  Design Manager - Lifestyle - Senior  [senior design manager]  conf=0.80
+        Design Manager at Gensler Experience Design group with Lifestyle specialization aligns with brand-environment and experiential design leadership.
+  KEEP  Experience Design Manager  [design manager]  conf=0.92
+        Experience Design Manager explicitly names the experience-design craft and leadership seniority; Gensler Experience Design group confirms experiential context.
+  KEEP  Design Manager - Mission Critical / Industrial  [design manager]  conf=0.85
+        Design Manager at Gensler's Experience Design group signals design leadership in a craft domain (mission-critical/industrial design); aligns with design-management scope.
+  KEEP  Brand + Environmental Graphic Designer - Mid Level  [environmental graphic designer]  conf=0.80
+        Brand + Environmental Graphic Designer at mid-level is environmental/spatial graphics work, which is relevant craft in the experiential design domain.
+  KEEP  Project Manager (Design Manager) - Sports  [design manager / creative producer]  conf=0.75
+        Project Manager (Design Manager) in Sports at Gensler's Experience Design group signals a design-manager or creative-producer role in experiential/environmental domain.
+  KEEP  Design Manager - Retail - Senior  [senior design manager]  conf=0.80
+        Design Manager - Retail (Senior) at Gensler's Experience Design group signals senior design leadership in retail environment/experiential craft.
+  KEEP  Brand / Environmental Graphic Designer  [environmental graphic designer]  conf=0.85
+        Environmental and graphic design are both in-scope crafts; at Gensler's Experience Design group, this signals hands-on design work in experiential/spatial contexts rather than marketing collateral.
+  KEEP  Design Manager - Sciences  [design manager – sciences]  conf=0.75
+        Sciences/museum design at Gensler's Experience Design group signals exhibition and experiential work, which aligns with the target studio types; design-leadership in that craft is in scope.
+  KEEP  Design Director  [design director]  conf=0.90
+        Design Director is senior creative-leadership; at Gensler's Experience Design group, this signals strategic design direction in experiential/exhibition work, which matches the target craft and seniority.
+  KEEP  Design Manager/Project Manager  [design manager / creative lead]  conf=0.75
+        Design Manager at Gensler's Experience Design group signals design leadership in the experiential craft; PM component is rescue-able if embedded in a creative-leadership context, though hybrid PM/design titles carry ambiguity.
+  KEEP  Design Manager (m/f/d)  [design manager / design lead]  conf=0.78
+        Design Manager at Gensler's Experience Design group is a clear design-leadership role in the experiential/exhibition design craft appropriate for a mid-to-senior designer.
+  drop  Design Manager - Workplace  conf=0.78
+        why: Design manager at Gensler Workplace group likely refers to interior/architectural project management rather than creative design leadership or hands-on design craft in experiential/exhibition space.
+  drop  Design Manager - Workplace Interiors  conf=0.75
+        why: Design Manager – Workplace Interiors at Gensler likely refers to interior architecture / office fit-out rather than experiential, exhibition, or interactive design.
+  drop  Design Manager - Interiors  conf=0.72
+        why: Design Manager – Interiors at Gensler suggests interior architecture or workplace design rather than experiential, exhibition, or interactive design craft.
+  drop  Design Manager - Workplace/Commercial Interiors  conf=0.80
+        why: Design Manager for Workplace/Commercial Interiors at Gensler is interior architecture / workplace design, not exhibition, experiential, or creative-tech craft.
+  drop  Graphic Designer - Brand - Junior  conf=0.90
+        why: Graphic Designer - Brand is print/marketing-collateral work, not exhibition-graphics, environmental-graphics, or design-leadership at a relevant craft studio.
+  drop  Design Director – Interiors  conf=0.85
+        why: Design Director – Interiors is architectural interior design leadership, not exhibition, experiential, creative-tech, or immersive craft.
+  drop  Marketing Graphic Designer - Mid Level  conf=0.95
+        why: Marketing Graphic Designer is marketing-only collateral work, outside exhibition, environmental, or experiential design craft.
+  drop  Design Manager/Project Manager - Workplace Interiors  conf=0.75
+        why: Design Manager/Project Manager for Workplace Interiors is interior architecture / workplace design, not exhibition, experiential, or creative-tech craft.
+  drop  Design Manager - Complex Architectural Projects  conf=0.85
+        why: Design Manager - Complex Architectural Projects is general architecture/master planning, not exhibition, experiential, creative-tech, or immersive craft.
+  drop  Design Manager  conf=0.70
+        why: Generic 'Design Manager' without discipline or context is ambiguous; while Gensler's Experience Design group suggests experiential work, the title alone lacks sufficient craft signal to confirm it is design-leadership in the target studio t
+  drop  Design Manager - Workplace Interiors  conf=0.75
+        why: Workplace interiors is architectural/built-environment work; while design-leadership is in scope, the discipline (interiors/architecture) falls outside the target experience-design, exhibition, and creative-tech crafts.
+  drop  Design Manager - Workplace Interiors & Architecture  conf=0.75
+        why: Workplace interiors and architecture are outside the target exhibition, experiential, and creative-tech crafts; the role is design-leadership but the discipline is not aligned.
+  drop  Studio Director – Workplace Interiors  conf=0.75
+        why: Studio director is design-leadership, but workplace interiors is architectural/built-environment work outside the target exhibition, experiential, and creative-tech focus areas.
+  drop  Design Manager - Retail  conf=0.70
+        why: Retail design, while experiential, is typically interior/architectural; without evidence this is interactive, immersive, or exhibition-focused, it falls outside the target studio types (Local Projects, Bluecadet, etc.).
+  drop  Design Manager  conf=0.70
+        why: Generic 'Design Manager' without discipline qualifier is too ambiguous; Gensler's Experience Design group context helps, but the title alone does not confirm craft alignment with exhibition, experiential, or creative-tech leadership.
+  drop  Design Manager/Project Manager - Aviation  conf=0.60
+        why: Aviation design is infrastructure/interior architecture; the hybrid 'Design Manager/Project Manager' title also blurs whether this is creative-design leadership or operational project management.
+  drop  Assistant Design Manager - Workplace Interiors  conf=0.65
+        why: Assistant Design Manager at Gensler's Experience Design group could be junior design leadership, but 'Workplace Interiors' signals architectural/interior design rather than the experiential, exhibition, interactive, or immersive craft this 
+
+Meow Wolf — 1 keep / 0 drop / 0 no-decision  (raw 1)
+  KEEP  Associate Creative Producer, Brand Creative  [creative producer]  conf=0.92
+        Associate Creative Producer at Meow Wolf directly matches the creative-producer craft and immersive/experiential specialty, with 'Brand Creative' suggesting integrated creative work at a leading experiential studio.
+
+=== TOTALS ===
+34 raw jobs, 17 kept (50%), 17 dropped, 0 no decision

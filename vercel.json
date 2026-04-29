@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "src/app/api/schools/route.ts": { "maxDuration": 120 },
+    "src/app/api/job-sites/route.ts": { "maxDuration": 120 },
+    "src/app/api/connections/route.ts": { "maxDuration": 60 },
+    "src/app/api/save-job/route.ts": { "maxDuration": 30 },
+    "src/app/api/saved-jobs/route.ts": { "maxDuration": 30 }
+  }
+}

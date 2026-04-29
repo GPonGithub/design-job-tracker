@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.env
+.env.local
+.env*.local
+service-account.json
+service-account.json.old.*
+# Ad-hoc diagnostic scripts that may embed credentials while being written.
+# Keep them local; never commit.
+debug_*.js
+*.log
+.DS_Store
+# Temporary helper scripts written by the dev-assist tooling.
+_tmp_*.js

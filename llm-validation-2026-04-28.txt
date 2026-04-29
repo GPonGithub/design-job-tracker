@@ -1,0 +1,49 @@
+
+Gallagher & Associates — 0 keep / 0 drop / 3 no-decision  (raw 3)
+  ???   Exhibit Designer  [no LLM decision]
+  ???   Senior Exhibit Designer  [no LLM decision]
+  ???   Senior Graphic Designer  [no LLM decision]
+
+Solid Light — 0 keep / 0 drop / 1 no-decision  (raw 1)
+  ???   Creative Director - Full Time  [no LLM decision]
+
+Gensler (Experience Design group) — 2 keep / 1 drop / 26 no-decision  (raw 29)
+  KEEP  Design Manager/Project Manager  [design manager]  conf=0.72
+        Design Manager at Gensler's Experience Design group signals design leadership in experiential craft; hybrid PM responsibility is acceptable within a design-leadership context at an experiential firm, though dual titling creates ambiguity.
+  KEEP  Design Manager (m/f/d)  [design manager]  conf=0.78
+        Design Manager at Gensler's Experience Design group is a design-leadership role in the experiential space, indicating strategic direction over experience-design craft.
+  drop  Assistant Design Manager - Workplace Interiors
+        why: Assistant Design Manager focused on Workplace Interiors suggests administrative/operational management of interior-design projects rather than hands-on design craft or creative direction in experiential/exhibition work.
+  ???   Design Manager - Workplace  [no LLM decision]
+  ???   Design Manager – Sports & Entertainment - Senior  [no LLM decision]
+  ???   Design Manager - Lifestyle - Senior  [no LLM decision]
+  ???   Experience Design Manager  [no LLM decision]
+  ???   Design Manager - Workplace Interiors  [no LLM decision]
+  ???   Design Manager - Interiors  [no LLM decision]
+  ???   Design Manager - Mission Critical / Industrial  [no LLM decision]
+  ???   Design Manager - Workplace/Commercial Interiors  [no LLM decision]
+  ???   Graphic Designer - Brand - Junior  [no LLM decision]
+  ???   Brand + Environmental Graphic Designer - Mid Level  [no LLM decision]
+  ???   Design Director – Interiors  [no LLM decision]
+  ???   Marketing Graphic Designer - Mid Level  [no LLM decision]
+  ???   Project Manager (Design Manager) - Sports  [no LLM decision]
+  ???   Design Manager/Project Manager - Workplace Interiors  [no LLM decision]
+  ???   Design Manager - Complex Architectural Projects  [no LLM decision]
+  ???   Design Manager - Retail - Senior  [no LLM decision]
+  ???   Brand / Environmental Graphic Designer  [no LLM decision]
+  ???   Design Manager  [no LLM decision]
+  ???   Design Manager - Workplace Interiors  [no LLM decision]
+  ???   Design Manager - Workplace Interiors & Architecture  [no LLM decision]
+  ???   Studio Director – Workplace Interiors  [no LLM decision]
+  ???   Design Manager - Retail  [no LLM decision]
+  ???   Design Manager  [no LLM decision]
+  ???   Design Manager/Project Manager - Aviation  [no LLM decision]
+  ???   Design Manager - Sciences  [no LLM decision]
+  ???   Design Director  [no LLM decision]
+
+Meow Wolf — 1 keep / 0 drop / 0 no-decision  (raw 1)
+  KEEP  Associate Creative Producer, Brand Creative  [creative producer]  conf=0.88
+        Associate Creative Producer at Meow Wolf is an in-scope creative-producer title at a leading experiential/immersive studio, aligned with the candidate's background.
+
+=== TOTALS ===
+34 raw jobs, 3 kept (9%), 1 dropped, 30 no decision

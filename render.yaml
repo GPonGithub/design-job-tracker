@@ -1,0 +1,34 @@
+# Render deployment manifest.
+# https://render.com/docs/blueprint-spec
+#
+# Pasting this file into your Render account's "New Blueprint" flow (or
+# pointing a New Web Service at this repo) gives you the right build/start
+# commands for a Next.js + Playwright app on the free tier.
+#
+# Two env vars must be set in the Render dashboard AFTER the service is
+# created — they're marked sync=false here so Render doesn't try to copy
+# blank values from the manifest:
+#   - ANTHROPIC_API_KEY
+#   - GOOGLE_SERVICE_ACCOUNT_JSON  (full service-account JSON in one var)
+#
+# Optional fixed env vars are declared inline below.
+
+services:
+  - type: web
+    name: design-job-tracker
+    runtime: node
+    region: oregon
+    plan: free          # 512MB / shared CPU. Upgrade to "starter" ($7/mo) for always-on.
+    buildCommand: npm install --no-audit --no-fund && npx playwright install --with-deps chromium && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
+      # Tell the Playwright runtime to use the Chromium it downloaded
+      # during the build step (lives under ~/.cache/ms-playwright by default).
+      # Render preserves $HOME between build and start, so no override needed.
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: GOOGLE_SERVICE_ACCOUNT_JSON
+        sync: false
